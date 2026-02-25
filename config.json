@@ -1,0 +1,26 @@
+{
+    "sep": {
+        "Imagens": [
+            ".jpeg",
+            ".png",
+            ".jpg",
+            ".bitmap"
+        ],
+        "Arquivos de Texto": [
+            ".pdf",
+            ".txt"
+        ],
+        "Compactados": [
+            ".rar",
+            ".zip"
+        ],
+        "Outros": [],
+        "Executaveis": [
+            ".exe",
+            ".msi",
+            ".cmd",
+            ".bat"
+        ]
+    },
+    "path": "C:/Users/Rafae/OneDrive/Área de Trabalho/desktop - Copia"
+}
