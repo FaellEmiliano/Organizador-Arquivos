@@ -3,7 +3,7 @@ import pathlib as path
 import organizador,config
 
 
-arq = open("Organizador-Arquivos/config.json","r",encoding="utf-8")
+arq = open("config.json","r",encoding="utf-8")
 jsonguerso = json.load(arq)
 
 while True:

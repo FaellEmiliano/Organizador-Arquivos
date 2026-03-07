@@ -79,7 +79,7 @@ def configurar(data):
             case 0:
                 escolha2 = input('Deseja salvar as alterações?(s/n): ')
                 if escolha2 =='s':
-                    with open("Organizador-Arquivos/config.json","w",encoding="utf-8") as arq:
+                    with open("config.json","w",encoding="utf-8") as arq:
                         json.dump(data, arq, indent=4, ensure_ascii=False)
                 break
 

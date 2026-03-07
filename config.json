@@ -20,7 +20,13 @@
             ".msi",
             ".cmd",
             ".bat"
+        ],
+        "Office": [
+            ".xls",
+            ".word",
+            ".xlss",
+            ".pptx"
         ]
     },
-    "path": "C:/Users/Rafae/OneDrive/Área de Trabalho/desktop - Copia"
+    "path": "C:/Users/Rafae/OneDrive/Área de Trabalho/teste - Copia"
 }
